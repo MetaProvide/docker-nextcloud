@@ -8,7 +8,7 @@ jobs:
     container: hadolint/hadolint:latest-debian@sha256:951bcea0b2477d88ccee6bb87c5b089a2f7820e47a0690ad57ba3e1595124d90
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: hadolint
         run: |
@@ -23,7 +23,7 @@ jobs:
       VERSION: "27"
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Test build
         id: docker_build
@@ -39,7 +39,7 @@ jobs:
       VERSION: "28"
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Test build
         id: docker_build
@@ -55,7 +55,7 @@ jobs:
       VERSION: "29"
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Test build
         id: docker_build
@@ -71,7 +71,7 @@ jobs:
       VERSION: "30"
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Test build
         id: docker_build
